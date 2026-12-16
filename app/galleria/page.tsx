@@ -1,18 +1,21 @@
-import Image from "next/image"
-import tausta from '../../public/tausta2.jpg'
-import Gallery from "@/components/Gallery"
-
-export default async function Galleria() {
-    return (
-      <main className="flex flex-col items-center justify-between">
-        <div className='w-full px-5 sm:px-20 py-60 relative flex flex-col justify-center items-center'>
-            <Image src={tausta} priority alt='Työkaluja' fill className=' object-cover' />
-            <div className='relative z-10'>
-                <h2 className=' text-white text-4xl md:text-7xl font-bold'>Galleriamme</h2>
-            </div>
-        </div> 
-        <Gallery />
-      </main>
-    )
+import Gallery from "@/components/Gallery";
+export const metadata = { title: "Yritys ja referenssit" };
+export default function Company() {
+  return (
+    <article className="pad">
+      <small>E1K Urakointi Oy</small>
+      <h1>Yritys ja referenssit</h1>
+      <p>
+        E1K on tuusulalainen rakennusalan yritys. Työ elementtitoimittajan
+        urakoitsijana on opettanut, miten korjaukset sovitetaan käynnissä olevan
+        työmaan arkeen. Yhdistämme käytännön kokemuksen rakennusmestarin (AMK)
+        koulutukseen.
+      </p>
+      <h2>Kuvia työmailta</h2>
+      <Gallery />
+      <a className="btn dark" href="/otayhteytta">
+        Keskustellaan hankkeestasi →
+      </a>
+    </article>
+  );
 }
-  

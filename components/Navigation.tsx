@@ -1,23 +1,36 @@
-import Image from 'next/image'
-import Link from 'next/link'
-import React from 'react'
-import logo from '../public/logoE1K.png'
-import BurgerMenu from './BurgerMenu'
+"use client";
+import { useState } from "react";
+import { usePathname } from "next/navigation";
 
 export default function Navigation() {
+  const [open, setOpen] = useState(false);
+  const path = usePathname();
   return (
-    <div className='bg-white px-5 h-20 w-full flex justify-center items-center'>
-        <div className='w-full max-w-[1080px] text-black flex flex-row justify-between items-center'>
-            <Link href="/">
-                <Image src={logo} width={80} alt="vercel logo" />
-            </Link>
-            <div className='flex-none hidden sm:flex flex-row gap-6 text-gray-600 text-sm'>
-                <Link href={"/"}>Etusivu</Link>
-                <Link href={"/galleria"}>Galleria</Link>
-                <Link href={"/otayhteytta"}>Ota yhteyttä</Link>
-            </div>
-            <BurgerMenu />
-        </div>
-    </div>
-  )
+    <>
+      <nav
+        id="links"
+        className={open ? "open" : ""}
+        onClick={() => setOpen(false)}
+      >
+        <a aria-current={path === "/" ? "page" : undefined} href="/">
+          Etusivu
+        </a>
+        <a href="/#palvelut">Palvelut</a>
+        <a href="/galleria">Yritys ja referenssit</a>
+        <a href="/otayhteytta">Yhteystiedot</a>
+      </nav>
+      <a className="btn" href="/otayhteytta#lomake">
+        Ota yhteyttä <span>→</span>
+      </a>
+      <button
+        className="menu"
+        aria-controls="links"
+        aria-expanded={open}
+        aria-label="Valikko"
+        onClick={() => setOpen(!open)}
+      >
+        {open ? "×" : "☰"}
+      </button>
+    </>
+  );
 }

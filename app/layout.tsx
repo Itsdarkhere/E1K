@@ -1,31 +1,51 @@
-import './globals.css'
-import Navigation from '@/components/Navigation'
-import type { Metadata } from 'next'
-import { Inter } from 'next/font/google'
-import Footer from '@/components/Footer'
-import ProgressProviders from '@/components/ProgressProvider'
+import "./globals.css";
+import Navigation from "@/components/Navigation";
+import Image from "next/image";
 
-const inter = Inter({ subsets: ['latin'] })
+export const metadata = {
+  title: {
+    default: "E1K | Rakentamisen johtamista kokemuksella",
+    template: "%s | E1K",
+  },
+  description:
+    "Projektinjohto, rakennusmestari- ja työnjohtopalvelut sekä huoneistoremonttien projektinhallinta. E1K Urakointi Oy, Tuusula.",
+};
 
-export const metadata: Metadata = {
-  title: 'E1K Urakointi Oy',
-  description: 'E1K Urakointi Oy',
-}
-
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
+export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body className={inter.className}>
-        <Navigation />
-        <ProgressProviders>
-          {children}
-        </ProgressProviders>
-        <Footer />
+    <html lang="fi">
+      <body>
+        <header>
+          <a href="/" aria-label="E1K etusivu">
+            <Image
+              src="/logoE1K.png"
+              width={86}
+              height={48}
+              priority
+              alt="E1K"
+            />
+          </a>
+          <Navigation />
+        </header>
+        <main>{children}</main>
+        <footer>
+          <div>
+            <strong>E1K Urakointi Oy</strong>
+            <br />
+            Kankurintie 21, 04300 Tuusula
+          </div>
+          <div>
+            <a href="tel:+358443091120">+358 44 309 1120</a>
+            <br />
+            <a href="mailto:eemil.kortelainen@e1k.fi">
+              eemil.kortelainen@e1k.fi
+            </a>
+          </div>
+          <a className="btn" href="/otayhteytta">
+            Ota yhteyttä →
+          </a>
+        </footer>
       </body>
     </html>
-  )
+  );
 }
