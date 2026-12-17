@@ -4,8 +4,9 @@ import { useState } from "react";
 
 const slides = [
   ["12-min.jpg", "Elementtirakentaminen"],
-  ["32.jpeg", "Työmaan suunnittelu"],
-  ["7-min.jpg", "Elementtikorjaukset"],
+  ["IMG_0932.webp", "Valmis kylpyhuone"],
+  ["IMG_0542.webp", "Betonielementin asennus"],
+  ["IMG_7992.webp", "Kylpyhuoneremontti työn aikana"],
 ];
 export default function Hero() {
   const [index, setIndex] = useState(0);
@@ -37,21 +38,21 @@ export default function Hero() {
       <div className="controls">
         <button
           aria-label="Edellinen kuva"
-          onClick={() => setIndex((index + 2) % 3)}
+          onClick={() => setIndex((i) => (i + slides.length - 1) % slides.length)}
         >
           ←
         </button>
         <button
           aria-label="Seuraava kuva"
-          onClick={() => setIndex((index + 1) % 3)}
+          onClick={() => setIndex((i) => (i + 1) % slides.length)}
         >
           →
         </button>
-        <b>0{index + 1}</b>
+        <b>{String(index + 1).padStart(2, "0")}</b>
         <div className="track">
-          <div style={{ width: ((index + 1) / 3) * 100 + "%" }} />
+          <div style={{ width: ((index + 1) / slides.length) * 100 + "%" }} />
         </div>
-        03
+        {String(slides.length).padStart(2, "0")}
         <small aria-live="polite">{title}</small>
       </div>
     </section>
