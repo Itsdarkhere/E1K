@@ -4,11 +4,11 @@ import Image from "next/image";
 
 export const metadata = {
   title: {
-    default: "E1K | Rakentamisen johtamista kokemuksella",
+    default: "E1K | Rakennusurakointi ja remontit",
     template: "%s | E1K",
   },
   description:
-    "Projektinjohto, rakennusmestari- ja työnjohtopalvelut sekä huoneistoremonttien projektinhallinta. E1K Urakointi Oy, Tuusula.",
+    "Rakennusurakointi, huoneisto- ja kylpyhuoneremontit, rakennusmestari- ja työnjohtopalvelut sekä rakennusprojektien hallinta. E1K Urakointi Oy.",
 };
 
 export default function Layout({ children }: { children: React.ReactNode }) {

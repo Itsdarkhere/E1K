@@ -1,4 +1,5 @@
 import Contact from "@/components/Contact";
+import Image from "next/image";
 export const metadata = { title: "Yhteystiedot" };
 export default function Page() {
   return (
@@ -7,10 +8,11 @@ export default function Page() {
       <h1>Ota yhteyttä</h1>
       <div className="columns">
         <div>
+          <Image className="contact-portrait" src="/eemil-kortelainen.webp" alt="Eemil Kortelainen" width={1086} height={1448} sizes="(max-width: 850px) 75vw, 240px" />
           <p>
             <strong>Eemil Kortelainen</strong>
             <br />
-            Toimitusjohtaja
+            Toimitusjohtaja, rakennusmestari (AMK)
             <br />
             <a href="tel:+358443091120">+358 44 309 1120</a>
             <br />

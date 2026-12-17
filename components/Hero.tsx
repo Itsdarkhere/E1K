@@ -23,15 +23,12 @@ export default function Hero() {
       <div className="intro">
         <small>E1K Urakointi Oy</small>
         <h1>
-          Rakentamisen
+          Rakennusurakoitsija
           <br />
-          johtamista
-          <br />
-          <em>kokemuksella.</em>
+          rakennusliikkeille, yksityisille ja taloyhtiöille.
         </h1>
         <p>
-          Projektinjohto-, rakennusmestari- ja työnjohtopalvelut
-          rakennushankkeesi jokaiseen vaiheeseen.
+          Nopea, tehokas ja luotettava.
         </p>
         <a className="btn" href="#palvelut">
           Tutustu palveluihimme <span>↓</span>

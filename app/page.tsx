@@ -1,5 +1,5 @@
 import Hero from "@/components/Hero";
-import { services } from "./services";
+import { featuredServices } from "./services";
 import Image from "next/image";
 
 export default function Home() {
@@ -9,13 +9,27 @@ export default function Home() {
       <section className="pad" id="palvelut">
         <small>Palvelut</small>
         <h2>Miten voimme auttaa?</h2>
-        {services.map((s, i) => (
+        {featuredServices.map((s) => (
           <a key={s.slug} className="row" href={"/" + s.slug}>
-            <b>0{i + 1}</b>
             {s.title}
             <span>→</span>
           </a>
         ))}
+      </section>
+      <section className="pad client-promise">
+        <h2>Haluttu lopputulos sovitussa budjetissa.</h2>
+        <p>
+          Tarkastelemme jokaista rakennus- ja remonttiprojektia kokonaisuutena.
+          Laskemme materiaalien ja työn kustannukset huolellisesti, suunnittelemme
+          hankinnat ja valitsemme hankkeeseen soveltuvat, ammattitaitoiset urakoitsijat.
+          Seuraamme aikataulua, kustannuksia ja laatua koko projektin ajan.
+        </p>
+        <p>
+          Asiakkaana voit luottaa siihen, että pidämme sinut ajan tasalla.
+          Voit rakentaa tai remontoida kotisi ilman ylimääräistä stressiä.
+          Tavoitteemme on saavuttaa yhdessä sovittu lopputulos annetussa budjetissa.
+        </p>
+        <a className="btn dark" href="/otayhteytta">Keskustellaan hankkeestasi →</a>
       </section>
       <section className="split">
         <Image
@@ -25,16 +39,16 @@ export default function Home() {
           height={800}
         />
         <div>
-          <small>Huoneistoremontit</small>
+          <small>Huoneisto- ja kylpyhuoneremontit</small>
           <h2>
             Sinun kotisi.
             <br />
             <em>Sinun aikasi.</em>
           </h2>
           <p>
-            Meidän vastuullamme remontin johtaminen. Koordinoimme tekijät,
-            seuraamme kustannuksia ja valvomme laatua. Pysyt ajan tasalla ilman
-            päivittäisiä työmaakäyntejä.
+            Toteutamme remonttisi sovitusti tai johdamme sitä puolestasi.
+            Huolehdimme hankinnoista, tekijöistä, aikataulusta ja laadusta.
+            Pysyt ajan tasalla ilman päivittäisiä työmaakäyntejä.
           </p>
           <a className="btn" href="/huoneistoremontit">
             Tutustu remonttipalveluun →
@@ -45,8 +59,9 @@ export default function Home() {
         <small>Yritys ja referenssit</small>
         <h2>Työmaalta kertynyt kokemus</h2>
         <p>
-          E1K:n tausta on betonielementtien korjaustöissä. Tunnemme käytännön
-          työvaiheet ja niiden vaikutukset koko hankkeen aikatauluun.
+          Osaamisemme perustuu käytännön rakennustöihin, urakointiin ja
+          rakennusmestarin (AMK) koulutukseen. Yhdistämme työmaakokemuksen
+          huolelliseen projektinhallintaan.
         </p>
         <a className="btn dark" href="/galleria">
           Tutustu yritykseen →

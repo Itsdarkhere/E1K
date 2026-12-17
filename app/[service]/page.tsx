@@ -26,10 +26,10 @@ export default function Service(props: Props) {
               <li key={task}>{task}</li>
             ))}
           </ul>
-          {s.slug === "projektinjohto" && (
+          {(s.slug === "projektinjohto" || s.slug === "rakennusurakointi") && (
             <p>
               <a href="/betonielementtitoimittajat">
-                Projektinjohto betonielementtitoimittajille →
+                Palvelut betonielementtitoimittajille →
               </a>
             </p>
           )}

@@ -1,7 +1,7 @@
 'use client'
 import Image from 'next/image'
 import React, { ChangeEvent, useState } from 'react'
-import emil from '../public/emil1.jpeg'
+import emil from '../public/eemil-kortelainen.webp'
 import mail from '../public/mail.svg'
 import phone from '../public/phone.svg'
 import location from '../public/location.svg'
@@ -48,7 +48,7 @@ export default function Footer() {
         <div className='flex flex-col-reverse lg:flex-row'>
             <div className='w-full lg:w-1/2 bg-bg_tertiary flex flex-col sm:flex-row py-20 px-5 sm:px-20'>
                 <div className='flex flex-col justify-start w-full sm:w-1/2'>
-                    <Image className='max-w-[320px] w-full' src={emil} alt="Emil Kortelainen" />
+                    <Image className='max-w-[320px] w-full' src={emil} alt="Eemil Kortelainen" />
                     <h6 className=' text-text_primary text-lg pt-3 pb-1'>Eemil Kortelainen</h6>
                     <p className=' text-text_disabled text-sm'>Toimitusjohtaja</p>
                 </div>
