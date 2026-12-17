@@ -3,10 +3,16 @@ import Image from "next/image";
 import { useState } from "react";
 
 const slides = [
-  ["12-min.jpg", "Elementtirakentaminen"],
   ["IMG_0932.webp", "Valmis kylpyhuone"],
+  ["12-min.jpg", "Elementtirakentaminen"],
   ["IMG_0542.webp", "Betonielementin asennus"],
   ["IMG_7992.webp", "Kylpyhuoneremontti työn aikana"],
+  ["IMG_9537-2.webp", "Saunan rakenteet ja hormi"],
+  ["IMG_2954.webp", "Puurunko ja kattorakenteet"],
+  ["IMG_8192.webp", "Sisätilojen rakennustyöt"],
+  ["IMG_2753.webp", "Betonityöt rakennustyömaalla"],
+  ["IMG_5345.webp", "E1K työmaalla"],
+  ["IMG_5298.webp", "Elementtiasennus talvella"],
 ];
 export default function Hero() {
   const [index, setIndex] = useState(0);
