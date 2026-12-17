@@ -1,4 +1,3 @@
-import Gallery from "@/components/Gallery";
 import Image from "next/image";
 export const metadata = { title: "Yritys ja referenssit" };
 export default function Company() {
@@ -40,8 +39,7 @@ export default function Company() {
           <figcaption><strong>Eemil Kortelainen</strong><br />Toimitusjohtaja, rakennusmestari (AMK)</figcaption>
         </figure>
       </div>
-      <h2>Kuvia työmailta</h2>
-      <Gallery />
+      {/* Työmaakuvagalleria palautetaan uusien kuvien valmistuttua. */}
       <a className="btn dark" href="/otayhteytta">
         Keskustellaan hankkeestasi →
       </a>
