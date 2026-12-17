@@ -21,15 +21,6 @@ export default function Page() {
             </a>
           </p>
           <p>
-            <strong>Tuulia Kortelainen</strong>
-            <br />
-            Laskutus
-            <br />
-            <a href="mailto:tuulia.kortelainen@e1k.fi">
-              tuulia.kortelainen@e1k.fi
-            </a>
-          </p>
-          <p>
             E1K Urakointi Oy
             <br />
             Kankurintie 21, 04300 Tuusula

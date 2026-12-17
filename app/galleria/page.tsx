@@ -10,14 +10,29 @@ export default function Company() {
         <div>
           <p>
             E1K Urakointi Oy palvelee rakennusliikkeitä, yksityisiä ja taloyhtiöitä.
-            Kokemuksemme pohjautuu käytännön rakennustyöhön ja rakennusliikkeille
-            tehtyyn urakointiin. Yhdistämme rakennusmestarin (AMK) koulutuksen
-            käytännön osaamiseen ja huolelliseen projektinhallintaan.
+            Olemme olleet mukana urakoimassa valmiiksi yli 300 rakennuskohdetta
+            alusta loppuun. Osaamisemme perustuu omakohtaiseen kokemukseen
+            rakennus- ja urakointitöistä sekä rakennusmestarin (AMK)
+            koulutukseen.
           </p>
           <p>
-            Tarkoituksemme on löytää asiakkaan tarpeisiin sopivat ratkaisut,
-            suunnitella kustannukset huolellisesti ja viedä jokainen hanke
-            hallitusti kohti haluttua lopputulosta.
+            Olemme työskennelleet kerrostalotyömailla ja suurissa julkisissa
+            rakennushankkeissa, toteuttaneet toimitilamuutoksia ja
+            huoneistoremontteja sekä olleet mukana urakoimassa omakotitaloja.
+            Käytännön rakennustyö on luonut vahvan pohjan projektinhallinnan
+            ja työnjohdon osaamisellemme.
+          </p>
+          <p>
+            Tavoitteemme on löytää asiakkaan tarpeisiin sopivat ratkaisut,
+            suunnitella kustannukset huolellisesti ja viedä hanke hallitusti
+            kohti sovittua lopputulosta.
+          </p>
+          <p>
+            &ldquo;Käytännön kokemus on opettanut, mitä rakentamisen onnistuminen
+            vaatii. Tuon tämän osaamisen ja vuosien aikana rakentamani
+            yhteistyöverkoston asiakkaidemme käyttöön.&rdquo;
+            <br />
+            <strong>– Eemil Kortelainen</strong>
           </p>
         </div>
         <figure className="person">

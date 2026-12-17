@@ -29,6 +29,19 @@ export default function Home() {
           Voit rakentaa tai remontoida kotisi ilman ylimääräistä stressiä.
           Tavoitteemme on saavuttaa yhdessä sovittu lopputulos annetussa budjetissa.
         </p>
+        <h3>Edulliset materiaalihankinnat</h3>
+        <p>
+          Olemme vuosien aikana tehneet suuria hankintoja rakennustarvikeliikkeistä.
+          Pitkäaikaisten tavarantoimittajasuhteidemme ja hankintakokemuksemme avulla
+          voimme tarjota kokonaisurakan materiaalitoimituksia kilpailukykyiseen
+          hintaan laadusta tinkimättä.
+        </p>
+        <h3>Apua myös suunnitteluun</h3>
+        <p>
+          Tarvittaessa autamme löytämään hankkeeseesi sopivan arkkitehdin tai
+          sisustussuunnittelijan. Hyödynnämme kokemustamme ja verkostoamme, jotta
+          suunnitelmat ja toteutus muodostavat toimivan kokonaisuuden.
+        </p>
         <a className="btn dark" href="/otayhteytta">Keskustellaan hankkeestasi →</a>
       </section>
       <section className="split">
@@ -59,9 +72,11 @@ export default function Home() {
         <small>Yritys ja referenssit</small>
         <h2>Työmaalta kertynyt kokemus</h2>
         <p>
-          Osaamisemme perustuu käytännön rakennustöihin, urakointiin ja
-          rakennusmestarin (AMK) koulutukseen. Yhdistämme työmaakokemuksen
-          huolelliseen projektinhallintaan.
+          Olemme olleet mukana urakoimassa valmiiksi yli 300 rakennuskohdetta
+          alusta loppuun. Kokemuksemme kattaa kerrostalotyömaat, suuret julkiset
+          rakennushankkeet, toimitilamuutokset, huoneistoremontit ja
+          omakotitalojen rakentamisen. Projektinjohto- ja työnjohto-osaamisemme
+          on syntynyt omakohtaisesta rakennustyöstä ja urakoinnista.
         </p>
         <a className="btn dark" href="/galleria">
           Tutustu yritykseen →
