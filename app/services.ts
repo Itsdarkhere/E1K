@@ -41,7 +41,7 @@ export const services = [
   {
     "slug": "projektinjohto",
     "title": "Rakennusprojektin hallinta",
-    "image": "32.jpeg",
+    "image": "IMG_2753.webp",
     "lead": "Johdamme rakennusprojektia kokonaisuutena suunnittelusta valmiiseen lopputulokseen. Selvitämme työn ja materiaalien kustannukset huolellisesti, kilpailutamme urakoitsijat ja seuraamme budjettia, aikataulua sekä laatua. Projektinhallinnan osaamisemme on syntynyt omakohtaisesta kokemuksesta työmailla ja urakoinnissa.",
     "tasks": [
       "Hankkeen kokonaisuuden ja tavoitteiden kartoitus sekä kustannuslaskenta.",
