@@ -3,7 +3,10 @@ import { useState } from "react";
 
 type Status = "idle" | "sending" | "success" | "error" | "invalid";
 
-export default function Contact() {
+type Topic = "hanke" | "urakoitsija";
+
+export default function Contact({ initialTopic = "hanke" }: { initialTopic?: Topic }) {
+  const [topic, setTopic] = useState<Topic>(initialTopic);
   const [status, setStatus] = useState<Status>("idle");
   const [fallback, setFallback] = useState("");
 
@@ -18,6 +21,7 @@ export default function Contact() {
         const name = String(formData.get("name") ?? "").trim();
         const email = String(formData.get("email") ?? "").trim();
         const message = String(formData.get("message") ?? "").trim();
+        const subject = topic === "urakoitsija" ? "Urakoitsijayhteistyö E1K" : "Yhteydenotto E1K:n verkkosivuilta";
         if (!name || !email || !message) {
           setStatus("invalid");
           return;
@@ -25,7 +29,7 @@ export default function Contact() {
         // Keep a user-controlled alternative in case the email service fails.
         setFallback(
           "mailto:eemil.kortelainen@e1k.fi?subject=" +
-            encodeURIComponent("Yhteydenotto E1K:n verkkosivuilta") +
+            encodeURIComponent(subject) +
             "&body=" + encodeURIComponent(
               "Nimi: " + name + "\nSähköposti: " + email + "\n\n" + message
             )
@@ -35,7 +39,7 @@ export default function Contact() {
           const response = await fetch("/api/email", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ name, email, message }),
+            body: JSON.stringify({ name, email, message, topic }),
           });
           if (response.status === 400) {
             setStatus("invalid");
@@ -52,6 +56,17 @@ export default function Contact() {
       }}
     >
       <label>
+        Yhteydenoton aihe
+        <select
+          name="topic"
+          value={topic}
+          onChange={(e) => setTopic(e.target.value === "urakoitsija" ? "urakoitsija" : "hanke")}
+        >
+          <option value="hanke">Rakennus- tai remonttihanke</option>
+          <option value="urakoitsija">Urakoitsijayhteistyö</option>
+        </select>
+      </label>
+      <label>
         Nimi
         <input name="name" autoComplete="name" required maxLength={120} />
       </label>
@@ -66,7 +81,9 @@ export default function Contact() {
         />
       </label>
       <label>
-        Kerro hankkeen sijainnista, laajuudesta ja aikataulusta
+        {topic === "urakoitsija"
+          ? "Kerro yrityksestänne, osaamisestanne ja toimialueestanne"
+          : "Kerro hankkeen sijainnista, laajuudesta ja aikataulusta"}
         <textarea name="message" rows={6} required maxLength={5000} />
       </label>
       <button className="btn dark" type="submit" disabled={status === "sending"}>

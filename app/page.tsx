@@ -82,6 +82,16 @@ export default function Home() {
           Tutustu yritykseen →
         </a>
       </section>
+      <section className="pad client-promise" id="urakoitsijat">
+        <h2>Haluatko yhteistyökumppaniksi?</h2>
+        <p>
+          Laita viestiä ja kerro osaamisestanne.
+          Olemme yhteydessä, kun tarvitsemme tekijää!
+        </p>
+        <a className="btn dark" href="/otayhteytta?aihe=urakoitsija#lomake">
+          Kerro osaamisestanne →
+        </a>
+      </section>
     </>
   );
 }

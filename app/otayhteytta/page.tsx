@@ -1,7 +1,9 @@
 import Contact from "@/components/Contact";
 import Image from "next/image";
 export const metadata = { title: "Yhteystiedot" };
-export default function Page() {
+type PageProps = { searchParams?: { aihe?: string | string[] } };
+export default function Page({ searchParams }: PageProps) {
+  const initialTopic = searchParams?.aihe === "urakoitsija" ? "urakoitsija" : "hanke";
   return (
     <article className="pad">
       <small>Yhteystiedot</small>
@@ -25,8 +27,18 @@ export default function Page() {
             <br />
             Kankurintie 21, 04300 Tuusula
           </p>
+          <section id="urakoitsijat">
+            <h3>Haluatko yhteistyökumppaniksi?</h3>
+            <p>
+              Laita viestiä ja kerro osaamisestanne.
+              Olemme yhteydessä, kun tarvitsemme tekijää!
+            </p>
+            <a className="btn dark" href="/otayhteytta?aihe=urakoitsija#lomake">
+              Kerro osaamisestanne →
+            </a>
+          </section>
         </div>
-        <Contact />
+        <Contact initialTopic={initialTopic} />
       </div>
     </article>
   );

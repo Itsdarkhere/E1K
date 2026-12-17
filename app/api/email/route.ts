@@ -5,7 +5,7 @@ const recipient = "eemil.kortelainen@e1k.fi";
 export const runtime = "nodejs";
 
 export async function POST(req: Request) {
-  const { name, email, message } = (await req.json().catch(() => null)) ?? {};
+  const { name, email, message, topic } = (await req.json().catch(() => null)) ?? {};
   if (
     ![name, email, message].every((v) => typeof v === "string" && v.trim()) ||
     name.length > 120 ||
@@ -31,7 +31,7 @@ export async function POST(req: Request) {
       to: recipient,
       from: sender,
       replyTo: email.trim(),
-      subject: "E1K – Yhteydenotto: " + name.trim(),
+      subject: (topic === "urakoitsija" ? "E1K – Urakoitsijayhteistyö: " : "E1K – Yhteydenotto: ") + name.trim(),
       text: [name.trim(), email.trim(), message.trim()].join("\n"),
     });
     return NextResponse.json({ ok: true });
