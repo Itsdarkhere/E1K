@@ -98,6 +98,9 @@ export default function Home() {
         <h2>Ota yhteyttä</h2>
         <div className="columns" style={{ alignItems: "start" }}>
           <div>
+            <h3 style={{ fontSize: "clamp(23px, 2.4vw, 36px)", fontWeight: 500, letterSpacing: "-0.035em", lineHeight: 1.15, margin: "0 0 20px" }}>
+              Luotettavaa Urakointia vuodesta 2019
+            </h3>
             <p>
               Kerro meille hankkeestasi tai ota yhteyttä yhteistyöhön liittyen.
             </p>
