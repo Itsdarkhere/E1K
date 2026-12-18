@@ -118,10 +118,6 @@ export default function Home() {
                 sizes="180px"
                 style={{ width: "180px", maxWidth: "100%", height: "auto", objectFit: "contain", filter: "none" }}
               />
-              <div aria-label="AAA-luottoluokitus" style={{ border: "1px solid #bcbcb7", padding: "14px 22px", textAlign: "center", background: "#fff" }}>
-                <strong style={{ display: "block", fontSize: "42px", lineHeight: 1.1, letterSpacing: "-0.04em" }}>AAA</strong>
-                <span style={{ fontSize: "14px", whiteSpace: "nowrap" }}>Luottoluokitus</span>
-              </div>
             </div>
             <p>
               <a href="tel:+358443091120">+358 44 309 1120</a>
