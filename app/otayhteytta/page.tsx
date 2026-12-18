@@ -14,7 +14,7 @@ export default function Page({ searchParams }: PageProps) {
           <p>
             <strong>Eemil Kortelainen</strong>
             <br />
-            Toimitusjohtaja, rakennusmestari (AMK)
+            Toimitusjohtaja, rakennusmestari
             <br />
             <a href="tel:+358443091120">+358 44 309 1120</a>
             <br />
