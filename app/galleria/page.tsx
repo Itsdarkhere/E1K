@@ -11,7 +11,7 @@ export default function Company() {
             E1K Urakointi Oy palvelee rakennusliikkeitä, yksityisiä ja taloyhtiöitä.
             Olemme olleet mukana urakoimassa valmiiksi yli 300 rakennuskohdetta
             alusta loppuun. Osaamisemme perustuu omakohtaiseen kokemukseen
-            rakennus- ja urakointitöistä sekä rakennusmestarin (AMK)
+            rakennus- ja urakointitöistä sekä rakennusmestarin
             koulutukseen.
           </p>
           <p>
@@ -36,7 +36,7 @@ export default function Company() {
         </div>
         <figure className="person">
           <Image src="/eemil-kortelainen.webp" alt="Eemil Kortelainen" width={1086} height={1448} sizes="(max-width: 850px) 75vw, 300px" />
-          <figcaption><strong>Eemil Kortelainen</strong><br />Toimitusjohtaja, rakennusmestari (AMK)</figcaption>
+          <figcaption><strong>Eemil Kortelainen</strong><br />Toimitusjohtaja, rakennusmestari</figcaption>
         </figure>
       </div>
       {/* Työmaakuvagalleria palautetaan uusien kuvien valmistuttua. */}
