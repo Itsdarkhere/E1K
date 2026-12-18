@@ -18,33 +18,40 @@ export default function Home() {
           </a>
         ))}
       </section>
-      <section className="pad client-promise">
-        <h2>Haluttu lopputulos sovitussa budjetissa.</h2>
-        <p>
-          Tarkastelemme jokaista rakennus- ja remonttiprojektia kokonaisuutena.
-          Laskemme materiaalien ja työn kustannukset huolellisesti, suunnittelemme
-          hankinnat ja valitsemme hankkeeseen soveltuvat, ammattitaitoiset urakoitsijat.
-          Seuraamme aikataulua, kustannuksia ja laatua koko projektin ajan.
-        </p>
-        <p>
-          Asiakkaana voit luottaa siihen, että pidämme sinut ajan tasalla.
-          Voit rakentaa tai remontoida kotisi ilman ylimääräistä stressiä.
-          Tavoitteemme on saavuttaa yhdessä sovittu lopputulos annetussa budjetissa.
-        </p>
-        <h3>Edulliset materiaalihankinnat</h3>
-        <p>
-          Olemme vuosien aikana tehneet suuria hankintoja rakennustarvikeliikkeistä.
-          Pitkäaikaisten tavarantoimittajasuhteidemme ja hankintakokemuksemme avulla
-          voimme tarjota kokonaisurakan materiaalitoimituksia kilpailukykyiseen
-          hintaan laadusta tinkimättä.
-        </p>
-        <h3>Apua myös suunnitteluun</h3>
-        <p>
-          Tarvittaessa autamme löytämään hankkeeseesi sopivan arkkitehdin tai
-          sisustussuunnittelijan. Hyödynnämme kokemustamme ja verkostoamme, jotta
-          suunnitelmat ja toteutus muodostavat toimivan kokonaisuuden.
-        </p>
-        <a className="btn dark" href="/otayhteytta">Keskustellaan hankkeestasi →</a>
+      <section className="pad client-promise" style={{ paddingBlock: "clamp(24px, 3vw, 48px)" }}>
+        <details>
+          <summary className="row" style={{ cursor: "pointer", borderBottom: "1px solid #bbb" }}>
+            Haluttu lopputulos sovitussa budjetissa.
+            <span aria-hidden="true">⌄</span>
+          </summary>
+          <div style={{ paddingTop: "32px" }}>
+            <p>
+              Tarkastelemme jokaista rakennus- ja remonttiprojektia kokonaisuutena.
+              Laskemme materiaalien ja työn kustannukset huolellisesti, suunnittelemme
+              hankinnat ja valitsemme hankkeeseen soveltuvat, ammattitaitoiset urakoitsijat.
+              Seuraamme aikataulua, kustannuksia ja laatua koko projektin ajan.
+            </p>
+            <p>
+              Asiakkaana voit luottaa siihen, että pidämme sinut ajan tasalla.
+              Voit rakentaa tai remontoida kotisi ilman ylimääräistä stressiä.
+              Tavoitteemme on saavuttaa yhdessä sovittu lopputulos annetussa budjetissa.
+            </p>
+            <h3>Edulliset materiaalihankinnat</h3>
+            <p>
+              Olemme vuosien aikana tehneet suuria hankintoja rakennustarvikeliikkeistä.
+              Pitkäaikaisten tavarantoimittajasuhteidemme ja hankintakokemuksemme avulla
+              voimme tarjota kokonaisurakan materiaalitoimituksia kilpailukykyiseen
+              hintaan laadusta tinkimättä.
+            </p>
+            <h3>Apua myös suunnitteluun</h3>
+            <p>
+              Tarvittaessa autamme löytämään hankkeeseesi sopivan arkkitehdin tai
+              sisustussuunnittelijan. Hyödynnämme kokemustamme ja verkostoamme, jotta
+              suunnitelmat ja toteutus muodostavat toimivan kokonaisuuden.
+            </p>
+            <a className="btn dark" href="/otayhteytta">Keskustellaan hankkeestasi →</a>
+          </div>
+        </details>
       </section>
       <section className="split">
         <Image
