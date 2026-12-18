@@ -1,3 +1,5 @@
+import Contact from "@/components/Contact";
+import trustedPartner from "../public/LUOTETTAVA.png";
 import Hero from "@/components/Hero";
 import { featuredServices } from "./services";
 import Image from "next/image";
@@ -91,6 +93,34 @@ export default function Home() {
         <a className="btn dark" href="/otayhteytta?aihe=urakoitsija#lomake">
           Kerro osaamisestanne →
         </a>
+      </section>
+      <section className="pad" id="yhteydenotto">
+        <h2>Ota yhteyttä</h2>
+        <div className="columns" style={{ alignItems: "start" }}>
+          <div>
+            <p>
+              Kerro meille hankkeestasi tai ota yhteyttä yhteistyöhön liittyen.
+            </p>
+            <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "24px", margin: "32px 0" }}>
+              <Image
+                src={trustedPartner}
+                alt="Luotettava Kumppani"
+                sizes="180px"
+                style={{ width: "180px", maxWidth: "100%", height: "auto", objectFit: "contain", filter: "none" }}
+              />
+              <div aria-label="AAA-luottoluokitus" style={{ border: "1px solid #bcbcb7", padding: "14px 22px", textAlign: "center", background: "#fff" }}>
+                <strong style={{ display: "block", fontSize: "42px", lineHeight: 1.1, letterSpacing: "-0.04em" }}>AAA</strong>
+                <span style={{ fontSize: "14px", whiteSpace: "nowrap" }}>Luottoluokitus</span>
+              </div>
+            </div>
+            <p>
+              <a href="tel:+358443091120">+358 44 309 1120</a>
+              <br />
+              <a href="mailto:eemil.kortelainen@e1k.fi">eemil.kortelainen@e1k.fi</a>
+            </p>
+          </div>
+          <Contact />
+        </div>
       </section>
     </>
   );
