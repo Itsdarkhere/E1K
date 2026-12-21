@@ -29,7 +29,7 @@ export const services = [
   {
     "slug": "tyonjohto",
     "title": "Rakennusmestari- ja työnjohtopalvelut",
-    "image": "11-min.jpg",
+    "image": "IMG_0932.webp",
     "lead": "Tarjoamme rakennusmestari- ja työnjohtopalveluita rakennusliikkeille, taloyhtiöille ja yksityisille. Johdamme työmaan arkea, yhteensovitamme työvaiheet ja huolehdimme sovitusta laadusta ja aikataulusta. Työnjohtokokemuksemme perustuu käytännön rakennustöihin ja urakointiin yli 300 rakennuskohteessa.",
     "tasks": [
       "Työmaan johtaminen ja tuotannonohjaus.",
