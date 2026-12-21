@@ -39,7 +39,7 @@ export default function Contact({ initialTopic = "hanke" }: { initialTopic?: Top
           const response = await fetch("/api/email", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ name, email, message, topic }),
+            body: JSON.stringify({ name, email, message, topic, website: String(formData.get("website") ?? "") }),
           });
           if (response.status === 400) {
             setStatus("invalid");
@@ -86,6 +86,10 @@ export default function Contact({ initialTopic = "hanke" }: { initialTopic?: Top
           : "Kerro hankkeen sijainnista, laajuudesta ja aikataulusta"}
         <textarea name="message" rows={6} required maxLength={5000} />
       </label>
+      <div hidden aria-hidden="true">
+        <label>Jätä tämä kenttä tyhjäksi<input name="website" tabIndex={-1} autoComplete="off" /></label>
+      </div>
+      <p className="form-privacy">Tietojasi käsitellään yhteydenottoosi vastaamiseksi. <a href="/tietosuoja">Tietosuojaseloste</a>.</p>
       <button className="btn dark" type="submit" disabled={status === "sending"}>
         {status === "sending" ? "Lähetetään…" : "Lähetä viesti →"}
       </button>

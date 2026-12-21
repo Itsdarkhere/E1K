@@ -1,5 +1,5 @@
 import React, { Dispatch, Fragment, SetStateAction } from 'react';
-import { Dialog, Transition } from '@headlessui/react';
+import { Dialog, DialogBackdrop, Transition } from '@headlessui/react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Pagination } from 'swiper/modules';
 import Image from 'next/image';
@@ -14,7 +14,7 @@ export default function ImagePopup(
     <div id='modal_container' className='w-full h-full relative'>
       <Transition show={popupOpen} as={Fragment}>
         <Dialog open={popupOpen} onClose={() => setPopupOpen(false)} className=' fixed z-50 top-0 left-0 w-full h-full flex justify-center items-center'>
-          <Dialog.Overlay className='fixed top-0 left-0 w-full h-full bg-black bg-opacity-50' />
+          <DialogBackdrop className='fixed top-0 left-0 w-full h-full bg-black bg-opacity-50' />
           <div id='image-modal' className=' w-4/5 h-4/5 outline-none flex justify-center items-center pointer-events-none' onClick={() => setPopupOpen(false)}>
             <Swiper
               modules={[Pagination]}
