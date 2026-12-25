@@ -2,18 +2,19 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { services } from "../services";
 
-type Props = { params: { service: string } };
+type Props = { params: Promise<{ service: string }> };
 export const generateStaticParams = () =>
   services.map((s) => ({ service: s.slug }));
-function getService({ params }: Props) {
-  return services.find((s) => s.slug === params.service) ?? notFound();
+async function getService({ params }: Props) {
+  const { service } = await params;
+  return services.find((s) => s.slug === service) ?? notFound();
 }
-export function generateMetadata(props: Props) {
-  const s = getService(props);
+export async function generateMetadata(props: Props) {
+  const s = await getService(props);
   return { title: s.title, description: s.lead };
 }
-export default function Service(props: Props) {
-  const s = getService(props);
+export default async function Service(props: Props) {
+  const s = await getService(props);
   return (
     <article className="pad">
       <a href="/#palvelut">← Kaikki palvelut</a>

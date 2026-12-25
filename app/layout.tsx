@@ -41,6 +41,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               eemil.kortelainen@e1k.fi
             </a>
           </div>
+          <a href="/tietosuoja">Tietosuoja</a>
           <a className="btn" href="/otayhteytta">
             Ota yhteyttä →
           </a>

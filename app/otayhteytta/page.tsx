@@ -1,9 +1,9 @@
 import Contact from "@/components/Contact";
 import Image from "next/image";
 export const metadata = { title: "Yhteystiedot" };
-type PageProps = { searchParams?: { aihe?: string | string[] } };
-export default function Page({ searchParams }: PageProps) {
-  const initialTopic = searchParams?.aihe === "urakoitsija" ? "urakoitsija" : "hanke";
+type PageProps = { searchParams: Promise<{ aihe?: string | string[] }> };
+export default async function Page({ searchParams }: PageProps) {
+  const initialTopic = (await searchParams).aihe === "urakoitsija" ? "urakoitsija" : "hanke";
   return (
     <article className="pad">
       <small>Yhteystiedot</small>
